@@ -1,5 +1,5 @@
 # Erzeugt die HTML-Seiten mit gemeinsamem Kopf und Fuß.
-STAND = "21. Dezember 2026"
+STAND = "23. Dezember 2026"
 MAIL = "mindo.app@web.de"
 NAV = '<nav><a href="index.html">Start</a><a href="support.html">Hilfe</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="impressum.html">Impressum</a></nav>'
 
@@ -90,20 +90,25 @@ page("datenschutz.html", "Datenschutzerklärung", f"""
 <h2>7. Übungsbilder</h2>
 <p>Bilder zu Übungen im Trainingsplan lädt die App von GitHub (GitHub Inc., USA). Dabei wird technisch deine IP-Adresse übertragen. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.</p>
 
-<h2>8. Übermittlung in die USA</h2>
-<p>OpenAI, RevenueCat, Supabase und GitHub haben ihren Sitz in den USA. Die Übermittlung stützt sich auf das EU-US Data Privacy Framework, soweit der Anbieter daran teilnimmt, und/oder auf die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).</p>
+<h2>8. Absturzberichte</h2>
+<p>Wenn die App abstürzt oder ein technischer Fehler auftritt, schickt sie automatisch einen Fehlerbericht an Sentry (Functional Software Inc., USA). Die Daten werden in der EU (Frankfurt) gespeichert. Der Bericht enthält nur technische Angaben: Art des Fehlers, Stelle im Programmcode, die zuletzt geöffneten Bildschirme der App, Gerätemodell, iOS-Version, App-Version und eine zufällige Kennung der Installation. Deine IP-Adresse und dein Standort werden <strong>nicht</strong> gespeichert. Es werden <strong>keine</strong> Bildschirmfotos und <strong>keine</strong> Inhalte wie Nachrichten, Aufgaben oder Listen übertragen.</p>
+<p>Zweck: Fehler finden und beheben, damit MINDO zuverlässig läuft. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer stabilen App). Die Berichte werden nach spätestens 90 Tagen gelöscht.</p>
 
-<h2>9. Kein Tracking, keine Werbung</h2>
-<p>MINDO enthält <strong>keine</strong> Werbung und <strong>keine</strong> Analyse- oder Tracking-Werkzeuge. Wir erstellen <strong>keine</strong> Profile und verkaufen <strong>keine</strong> Daten.</p>
+<h2>9. Übermittlung in die USA</h2>
+<p>OpenAI, RevenueCat, Supabase, Sentry und GitHub haben ihren Sitz in den USA. Die Übermittlung stützt sich auf das EU-US Data Privacy Framework, soweit der Anbieter daran teilnimmt, und/oder auf die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).</p>
 
-<h2>10. Deine Rechte</h2>
+<h2>10. Kein Tracking, keine Werbung</h2>
+<p>MINDO enthält <strong>keine</strong> Werbung und <strong>keine</strong> Analyse- oder Tracking-Werkzeuge (die Absturzberichte aus Punkt 8 dienen nur der Fehlerbehebung). Wir erstellen <strong>keine</strong> Profile und verkaufen <strong>keine</strong> Daten.</p>
+
+<h2>11. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib uns dafür an <a href="mailto:{MAIL}">{MAIL}</a>. Weil wir dein anonymes Konto keiner Person zuordnen können, hilft uns dabei deine Nutzer-ID. Du findest sie in der App unter <em>Profil → Abo</em> ganz unten: Tippe auf „Nutzer-ID kopieren“ und füge sie in deine E-Mail ein.</p>
+<p>Du kannst dein Konto und alle Daten auch selbst löschen: in der App unter <em>Profil → Daten &amp; Hilfe → Konto &amp; Daten löschen</em>. Dabei werden dein anonymes Konto und dein Nutzungszähler auf unserem Server sowie alle Daten auf deinem iPhone gelöscht. Ein Abo kündigst du getrennt davon in den Einstellungen deines iPhones.</p>
 <p>Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.</p>
 
-<h2>11. Kinder</h2>
+<h2>12. Kinder</h2>
 <p>MINDO richtet sich an Menschen ab 16 Jahren.</p>
 
-<h2>12. Änderungen</h2>
+<h2>13. Änderungen</h2>
 <p>Wenn sich die App ändert, passen wir diese Erklärung an. Es gilt die hier veröffentlichte Fassung.</p>
 """)
 
